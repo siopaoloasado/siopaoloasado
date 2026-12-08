@@ -1,14 +1,14 @@
-### paolomojic
+### siopaoloasado
 
-Student. I learn by rebuilding the things I use.
+I build things I want, then learn whatever the build needs.
 
-- Building browser tools with React, TypeScript and Vite.
-- Interested in databases, developer tooling and interfaces that explain themselves.
+- Java and Python.
+- React, TypeScript and Vite for the web.
 
-#### Featured
+#### Projects
 
-[**MySQL Lab Reviewer**](https://paolomojic.github.io/mysql-lab-reviewer/) — a MySQL practical
-reviewer with a hand-written SQL engine, closed-book drills and reverse-engineering puzzles.
-Runs entirely in the browser: no database server, no backend.
+[**MySQL Lab Reviewer**](https://siopaoloasado.github.io/mysql-lab-reviewer/) — a MySQL reviewer with
+graded drills, reverse-engineering puzzles and a simulated console. The SQL engine is written from
+scratch and runs entirely in the browser.
 
-[Source](https://github.com/paolomojic/mysql-lab-reviewer)
+[Source](https://github.com/siopaoloasado/mysql-lab-reviewer)
